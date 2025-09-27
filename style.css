@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box;
+}
+
+body{
+    background-image: url(./movie\ poster.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+    letter-spacing: 4px;
+
+    /* --- ADD THESE TWO LINES --- */
+    min-height: 100vh;
+    background-position: center; 
+    /* --------------------------- */
+}
+
+#wrapper{
+    background-color:rgba(10, 10, 10, 0.85) ;
+    max-width: 960px;
+    margin: 40px auto;
+    border-radius: 6px;
+    padding: 20px;
+    border: 3px solid#00c6ff;
+    
+}
+#page-banner{
+    background-color: #df5c3f;
+    padding: 10px 0;
+    text-align: center;
+    color: #444;
+    
+}
+
+#movie-list, #add-movie{
+    margin: 30px;
+}
+
+#movie-list ul li{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+#movie-list ul li:hover{
+    border-left: #00c6ff 2px solid;
+    background:rgba(0, 198, 255, 0.1);
+}
+
+.delete{
+    background-color: #df5b3f;
+    color: #fff;   
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete:hover {
+    background: maroon;
+}
+
+#add-movie input{
+    margin: 20px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 300px;
+    border-radius: 4px;
+}
+
+#add-movie button{
+    background: green;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#add-movie button:hover{
+    background: darkgreen;
+}
+
+.edit{
+   background-color: #df5b3f;
+    color: #fff;   
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer; 
+}
+
+.edit:hover{
+    background: maroon;
+}
+
+.edit-input{
+    flex: 1; /* Allows it to take up available space */
+    padding: 5px;
+    border: 1px solid #3498db; /* A light blue border */
+    border-radius: 4px;
+}
+
+.buttons{
+    display: flex;
+    gap: 10px;
+}
